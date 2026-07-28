@@ -8,7 +8,7 @@
 Automate your Termux setup with pre‑defined package collections, beautiful UI, progress tracking, and optional extras – all in one script.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/officialsycronix/termux-bootstrap/main/screenshots.jpgg" alt="Screenshot" width="600"/>
+  <img src="https://raw.githubusercontent.com/officialsycronix/termux-bootstrap/main/screenshots.jpg" alt="Screenshot" width="600"/>
 </p>
 
 ---
