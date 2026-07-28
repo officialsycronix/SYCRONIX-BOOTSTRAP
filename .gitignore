@@ -1,0 +1,15 @@
+# Logs
+*.log
+bootstrap.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Termux cache (optional)
+/usr/var/lib/apt/lists/
+/usr/var/cache/apt/archives/
